@@ -1,9 +1,66 @@
 {
- "updated": "2026-12-04T23:53:09.706416+00:00",
+ "updated": "2026-12-05T15:32:35.854564+00:00",
  "site": {
   "telegram": null
  },
  "items": [
+  {
+   "id": "e5c0f0fe5917000e",
+   "category": "scholarships",
+   "source": "Opportunities for Africans",
+   "title": "The CoRE-MH African Migration & Health Policy Dialogue and Training Workshop 2027 for early-career researchers (Fully Funded to Addis Ababa, Ethiopia)",
+   "url": "https://www.opportunitiesforafricans.com/the-core-mh-african-migration-health-policy-dialogue-and-training-workshop-2027/",
+   "published": "2026-12-05T15:26:06+00:00",
+   "raw": "Application Deadline: 30 December 2026 Applications are now open for the 2027 African Migration & Health Policy Dialogue and Training Workshop. Following the 2025 Winter School and the 2026 Spring… The post The CoRE-MH African Migration & Health Policy Dialogue and Training Workshop 2027 for early-career researchers (Fully Funded to Addis Ababa, Ethiopia) appeared first on Opportunities For Africans .",
+   "first_seen": "2026-12-05T15:32:35.854564+00:00",
+   "score": 5,
+   "summary": "Application Deadline: 30 December 2026 Applications are now open for the 2027 African Migration & Health Policy Dialogue and Training Workshop. Following the 2025 Winter School and the 2026 Spring… The post The CoRE-MH A",
+   "deadline": null,
+   "fully_funded": true
+  },
+  {
+   "id": "8fd5ece090b2d3a2",
+   "category": "scholarships",
+   "source": "Opportunities for Africans",
+   "title": "The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available)",
+   "url": "https://www.opportunitiesforafricans.com/the-eu-funded-synapse-youth-facilitators-programme-2027/",
+   "published": "2026-12-05T10:56:55+00:00",
+   "raw": "Application Deadline: January 15, 2027 Applications are now open for the 2027 SYNAPSE Youth Facilitators Programme. Train as a Youth Facilitator in Systems Thinking and lead virtual exchanges that connect… The post The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available) appeared first on Opportunities For Africans .",
+   "first_seen": "2026-12-05T15:32:35.854564+00:00",
+   "score": 4,
+   "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 SYNAPSE Youth Facilitators Programme. Train as a Youth Facilitator in Systems Thinking and lead virtual exchanges that connect… The post The E",
+   "deadline": null,
+   "fully_funded": false
+  },
+  {
+   "id": "8ddd9440bb18dd75",
+   "category": "scholarships",
+   "source": "Opportunities for Africans",
+   "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
+   "url": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
+   "published": "2026-12-05T10:36:43+00:00",
+   "raw": "Application Deadline: 5 January 2027 Applications are now open for the 2027 Professional Provident Society (PPS) Pioneer Scholarship. Now in its third year, the PPS Pioneer Scholarship continues to create… The post The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans. appeared first on Opportunities For Africans .",
+   "first_seen": "2026-12-05T15:32:35.854564+00:00",
+   "score": 5,
+   "summary": "Application Deadline: 5 January 2027 Applications are now open for the 2027 Professional Provident Society (PPS) Pioneer Scholarship. Now in its third year, the PPS Pioneer Scholarship continues to create… The post The P",
+   "deadline": null,
+   "fully_funded": false
+  },
+  {
+   "id": "326f236218ba3ea3",
+   "category": "papers",
+   "source": "Hugging Face Daily Papers",
+   "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+   "url": "https://huggingface.co/papers/2612.04936",
+   "published": "2026-12-02T19:00:00.000Z",
+   "raw": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce",
+   "upvotes": 1,
+   "first_seen": "2026-12-05T15:32:35.854564+00:00",
+   "score": 3,
+   "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce",
+   "deadline": null,
+   "fully_funded": null
+  },
   {
    "id": "a0d1159888f1f965",
    "category": "scholarships",
