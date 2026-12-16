@@ -1,9 +1,68 @@
 {
- "updated": "2026-12-16T17:08:13.473389+00:00",
+ "updated": "2026-12-16T23:25:30.321395+00:00",
  "site": {
   "telegram": null
  },
  "items": [
+  {
+   "id": "812657b00c1e6f10",
+   "category": "papers",
+   "source": "Hugging Face Daily Papers",
+   "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+   "url": "https://huggingface.co/papers/2612.24939",
+   "published": "2026-12-14T19:00:00.000Z",
+   "raw": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the real world in which a robot rehearses a program, predicts its outcome, and receives feedback before acting. A shared formal task specification unifies task-relevant modeling, deterministic checks of task conditions and safety constraints during rehearsal, and vision-corroborated progress assessment;",
+   "upvotes": 1,
+   "first_seen": "2026-12-16T23:25:30.321395+00:00",
+   "score": 4,
+   "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that recon",
+   "deadline": null,
+   "fully_funded": null
+  },
+  {
+   "id": "cbce6eeaf7cafa3c",
+   "category": "papers",
+   "source": "Hugging Face Daily Papers",
+   "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+   "url": "https://huggingface.co/papers/2612.22969",
+   "published": "2026-09-29T20:00:00.000Z",
+   "raw": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters rei",
+   "upvotes": 2,
+   "first_seen": "2026-12-16T23:25:30.321395+00:00",
+   "score": 4,
+   "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical",
+   "deadline": null,
+   "fully_funded": null
+  },
+  {
+   "id": "9c7efb13255a15c5",
+   "category": "papers",
+   "source": "Hugging Face Daily Papers",
+   "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+   "url": "https://huggingface.co/papers/2612.12715",
+   "published": "2026-12-07T19:00:00.000Z",
+   "raw": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text. However, continuously improving such planners remains challenging: existing approaches rely on either costly simulation environments that suffer from sim-to-real gaps or fixed annotated video datasets that cannot adapt to a planner's evolving weaknesses. We propose STAMP, a two-stage proposer-planner co-evolution framework that adaptively synthesizes training tasks to address these limitations. In Stage",
+   "upvotes": 1,
+   "first_seen": "2026-12-16T23:25:30.321395+00:00",
+   "score": 3,
+   "summary": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text. However, continuously impr",
+   "deadline": null,
+   "fully_funded": null
+  },
+  {
+   "id": "1ba6720a6c94729f",
+   "category": "articles",
+   "source": "Google Research",
+   "title": "Building planetary resilience against disease outbreaks",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "published": "2026-12-16T21:50:44+00:00",
+   "raw": "Earth AI",
+   "first_seen": "2026-12-16T23:25:30.321395+00:00",
+   "score": 3,
+   "summary": "Earth AI",
+   "deadline": null,
+   "fully_funded": null
+  },
   {
    "id": "469fdaea1ba81413",
    "category": "scholarships",
