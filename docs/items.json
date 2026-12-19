@@ -1,9 +1,23 @@
 {
- "updated": "2026-12-19T11:56:53.516155+00:00",
+ "updated": "2026-12-19T20:14:16.372973+00:00",
  "site": {
   "telegram": null
  },
  "items": [
+  {
+   "id": "e4d8d421b276872b",
+   "category": "conferences",
+   "source": "WikiCFP Computer Vision",
+   "title": "PRML--EI 2027 : 2027 8th International Conference on Pattern Recognition and Machine Learning (PRML 2027)",
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203820&copyownerid=13881",
+   "published": "2026-12-19T20:14:16+00:00",
+   "raw": "2027 8th International Conference on Pattern Recognition and Machine Learning (PRML 2027) [Phuket, Thailand] [Jul 29, 2027 - Jul 31, 2027]",
+   "first_seen": "2026-12-19T20:14:16.372973+00:00",
+   "score": 3,
+   "summary": "2027 8th International Conference on Pattern Recognition and Machine Learning (PRML 2027) [Phuket, Thailand] [Jul 29, 2027 - Jul 31, 2027]",
+   "deadline": null,
+   "fully_funded": null
+  },
   {
    "id": "8a71205e1f5bd6f2",
    "category": "papers",
