@@ -1,9 +1,38 @@
 {
- "updated": "2026-12-20T12:04:36.256041+00:00",
+ "updated": "2026-12-20T20:34:06.878499+00:00",
  "site": {
   "telegram": null
  },
  "items": [
+  {
+   "id": "294eb8a4ec280407",
+   "category": "scholarships",
+   "source": "Opportunity Desk",
+   "title": "60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open – December 20, 2026.",
+   "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
+   "published": "2026-12-20T16:01:02+00:00",
+   "raw": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom and contribute to the development of their home countries. The scholarship covers either 50% or 100% of [...]",
+   "first_seen": "2026-12-20T20:34:06.878499+00:00",
+   "score": 6,
+   "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwe",
+   "deadline": null,
+   "fully_funded": false,
+   "sent": true
+  },
+  {
+   "id": "b7e5bc47139d3a38",
+   "category": "scholarships",
+   "source": "Opportunity Desk",
+   "title": "What a Master’s Year Really Gives You",
+   "url": "https://opportunitydesk.org/2026/12/20/what-a-masters-year-really-gives-you/",
+   "published": "2026-12-20T13:44:35+00:00",
+   "raw": "Before I walked across the stage at McEwan Hall on 23 November, I had opened 17 scholarship rejection emails. Surrounded by friends, family and resounding cheers, I could barely remember them. The “Master’s Year” I had spoken about for so long was one I had finally lived. Looking back, I realise that the experiences that [...]",
+   "first_seen": "2026-12-20T20:34:06.878499+00:00",
+   "score": 4,
+   "summary": "Before I walked across the stage at McEwan Hall on 23 November, I had opened 17 scholarship rejection emails. Surrounded by friends, family and resounding cheers, I could barely remember them. The “Master’s Year” I had s",
+   "deadline": null,
+   "fully_funded": false
+  },
   {
    "id": "e4d8d421b276872b",
    "category": "conferences",
