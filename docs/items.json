@@ -1,9 +1,54 @@
 {
- "updated": "2026-12-24T13:45:08.488023+00:00",
+ "updated": "2026-12-24T21:57:48.222550+00:00",
  "site": {
   "telegram": null
  },
  "items": [
+  {
+   "id": "db8c651197bce120",
+   "category": "papers",
+   "source": "Hugging Face Daily Papers",
+   "title": "Polyphase Looped Language Models",
+   "url": "https://huggingface.co/papers/2612.39608",
+   "published": "2026-12-22T19:00:00.000Z",
+   "raw": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single expl",
+   "upvotes": 6,
+   "first_seen": "2026-12-24T21:57:48.222550+00:00",
+   "score": 3,
+   "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They a",
+   "deadline": null,
+   "fully_funded": null
+  },
+  {
+   "id": "db4e38966dc10006",
+   "category": "papers",
+   "source": "Hugging Face Daily Papers",
+   "title": "Neural Cellular Automata for Combinatorial Optimization",
+   "url": "https://huggingface.co/papers/2612.37874",
+   "published": "2026-12-21T19:00:00.000Z",
+   "raw": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we inv",
+   "upvotes": 1,
+   "first_seen": "2026-12-24T21:57:48.222550+00:00",
+   "score": 3,
+   "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use h",
+   "deadline": null,
+   "fully_funded": null
+  },
+  {
+   "id": "440a8735863d9fc9",
+   "category": "papers",
+   "source": "Hugging Face Daily Papers",
+   "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+   "url": "https://huggingface.co/papers/2612.28568",
+   "published": "2026-12-16T19:00:00.000Z",
+   "raw": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answer that had opened our page arrived with the tag and no referrer (20 of 20; exact 95% interval 83% to",
+   "upvotes": 2,
+   "first_seen": "2026-12-24T21:57:48.222550+00:00",
+   "score": 3,
+   "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the",
+   "deadline": null,
+   "fully_funded": null
+  },
   {
    "id": "b5c3c95b9d98eeed",
    "category": "scholarships",
