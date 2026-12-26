@@ -1,9 +1,37 @@
 {
- "updated": "2026-12-26T12:55:14.634176+00:00",
+ "updated": "2026-12-26T20:49:54.785648+00:00",
  "site": {
   "telegram": null
  },
  "items": [
+  {
+   "id": "fa7c25ac97c20d34",
+   "category": "scholarships",
+   "source": "Opportunities for Africans",
+   "title": "The British Council Study UK GREAT Scholarships 2027/2028 for postgraduate study in the United Kingdom (£10,000 towards their tuition fee)",
+   "url": "https://www.opportunitiesforafricans.com/the-british-council-study-uk-great-scholarships-2027-2028/",
+   "published": "2026-12-26T17:34:57+00:00",
+   "raw": "Application Deadline: Varying by Institutions Applications are now open for the 2027/2028 British Council Study UK GREAT Scholarships. GREAT Scholarships offer students from 19 countries the opportunity to have at… The post The British Council Study UK GREAT Scholarships 2027/2028 for postgraduate study in the United Kingdom (£10,000 towards their tuition fee) appeared first on Opportunities For Africans .",
+   "first_seen": "2026-12-26T20:49:54.785648+00:00",
+   "score": 5,
+   "summary": "Application Deadline: Varying by Institutions Applications are now open for the 2027/2028 British Council Study UK GREAT Scholarships. GREAT Scholarships offer students from 19 countries the opportunity to have at… The p",
+   "deadline": null,
+   "fully_funded": false
+  },
+  {
+   "id": "a7a4837c3f78500c",
+   "category": "articles",
+   "source": "Roboflow Blog",
+   "title": "Introducing Cloud Jobs: Batch Processing for Your Workflows, Priced per Model Call",
+   "url": "https://roboflow.com/blog/cloud-jobs",
+   "published": "2026-12-26T14:00:00+00:00",
+   "raw": "Cloud Jobs runs a Roboflow Workflow over thousands of stored images and videos. You pay per model call at half the Cloud API price, and you see an estimate before you start.",
+   "first_seen": "2026-12-26T20:49:54.785648+00:00",
+   "score": 3,
+   "summary": "Cloud Jobs runs a Roboflow Workflow over thousands of stored images and videos. You pay per model call at half the Cloud API price, and you see an estimate before you start.",
+   "deadline": null,
+   "fully_funded": null
+  },
   {
    "id": "1699c5a3542795d5",
    "category": "scholarships",
