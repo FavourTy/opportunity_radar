@@ -1,9 +1,23 @@
 {
- "updated": "2026-12-27T13:06:55.849575+00:00",
+ "updated": "2026-12-27T21:26:06.874543+00:00",
  "site": {
   "telegram": null
  },
  "items": [
+  {
+   "id": "91ab09be6954d23d",
+   "category": "articles",
+   "source": "Google Research",
+   "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+   "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+   "published": "2026-10-27T17:35:00+00:00",
+   "raw": "Education Innovation",
+   "first_seen": "2026-12-27T21:26:06.874543+00:00",
+   "score": 4,
+   "summary": "Education Innovation",
+   "deadline": null,
+   "fully_funded": null
+  },
   {
    "id": "fa7c25ac97c20d34",
    "category": "scholarships",
